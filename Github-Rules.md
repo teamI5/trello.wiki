@@ -7,9 +7,13 @@
 - sub
     - **feature** : 단위 기능을 개발하는 브랜치로 기능 개발이 완료되면 develop 브랜치에 Merge
     - **hotfix** : master 브랜치로 배포를 했는데 버그가 생겼을 떄 긴급 수정하는 브랜치
+
 <br><br>
+
 ![image.png](https://i0.wp.com/lanziani.com/slides/gitflow/images/gitflow_1.png)
+
 <br><br><br><br>
+
 ### 깃헙 커밋 규칙
 
 작업 타입 | 작업내용

@@ -1,5 +1,5 @@
 
-### Git Branch(Git-Flow)
+### Git Branch(Github-Flow)
 
 - main
     - **master** : 기준이 되는 브랜치로 제품을 배포하는 브랜치
